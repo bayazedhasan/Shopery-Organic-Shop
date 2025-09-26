@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Shopery-Organic-Shop</title>
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -18,24 +19,24 @@
   </style>
 </head>
 
-<body>
+<body class="">
   <!-- first nevbar -->
 <header>
-    <section>
+    <section class="">
       <div class="bg-gray-700">
-      <div class="flex justify-between container mx-auto px-42">
-        <div class="flex justify-center items-center gap-2 transition-transform duration-300 ease-out hover:scale-110">
+      <div class="flex justify-between container mx-auto lg:px-42 px-4 md:px-0 lg:px-0 py-2 md:py-0 lg:py-0">
+        <div class=" flex justify-center items-center gap-2 transition-transform duration-300 ease-out hover:scale-110">
           <div>
-            <img src="assets/Map Pin.png" alt="" />
+            <img src="assets/Map Pin.png" alt=""  />
           </div>
           <div>
-            <p class="text-[#B3B3B3] text-[12px]">
+            <p class="text-[#B3B3B3] text-[5px] md:text-[12px] lg:text-[12px] ">
               Store Location: Lincoln- 344, Illinois, Chicago, USA
             </p>
           </div>
         </div>
         <div class="flex justify-center items-center">
-          <div class="flex justify-center items-center">
+          <div class="hidden md:block md:flex justify-center items-center">
             <div>
               <a href="">
               <p class="text-[#B3B3B3] text-[12px] transition-transform duration-300 ease-out hover:scale-110">Eng</p>
@@ -45,7 +46,7 @@
               <img class="w-4 text-[#B3B3B3]" src="assets/icons8-expand-arrow-24.png" alt="">
             </div>
           </div>
-          <div class="p-4 flex justify-center items-center">
+          <div class="hidden md:block p-4 md:flex justify-center items-center">
             <div>
               <a href="">
               <p class="text-[#B3B3B3] text-[12px] transition-transform duration-300 ease-out hover:scale-110">USA</p>
@@ -55,7 +56,7 @@
               <img class="w-4 text-[#B3B3B3]" src="assets/icons8-expand-arrow-24.png" alt="">
             </div>
           </div>
-          <h1 class="border-1 h-3 ml-[-12px] mr-[12px] border-gray-500"></h1>
+          <h1 class="hidden md:block border-1 h-3 ml-[-12px] mr-[12px] border-gray-500"></h1>
           <div class="flex gap-1">
            <div>
              <a href="">
@@ -71,20 +72,24 @@
     </div>
     </section>
     <!-- 2nd nevbar -->
-    <section>
+    <section class="">
       <div class="border-b-1 border-gray-200">
-        <div class="flex justify-between container mx-auto px-42 items-center p-4">
+        <div class="flex justify-between container mx-auto lg:px-42 items-center p-4">
           <div>
-            <img class="transition-transform duration-300 ease-out hover:scale-110" src="assets/Logo.png" alt="" />
+            <img class=" transition-transform duration-300 ease-out hover:scale-110" src="assets/Logo.png" alt="" />
           </div>
-            <div>
+          <div class="md:hidden lg:hidden">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-solid fa-bars"></i>
+          </div>
+            <div class="hidden md:block">
           <input type="search" placeholder="Search"
             class="fl px-8 py-2 rounded-l-lg border border-gray-300 focus:outline-none">
           <button class="px-8 py-2 bg-[#00B207] text-white font-medium rounded-r-lg hover:bg-green-700 transition-transform duration-300 ease-out hover:scale-110">
             Search
           </button>
           </div>
-          <div class="flex justify-center gap-3">
+          <div class="md:flex justify-center gap-3 hidden md:block">
             <div>
               <img class="transition-transform duration-300 ease-out hover:scale-110" src="assets/Heart.png" alt="" />
             </div>
@@ -100,7 +105,7 @@
       </div>
     </section>
     <!-- 3rd nevbar -->
-    <div class="flex justify-between container mx-auto px-42 p-3 items-center">
+    <div class="flex justify-end lg:justify-between container mx-auto lg:px-42 p-3 items-center">
       <div class="flex justify-center gap-5">
         <div class="flex justify-center items-center ">
           <div>
@@ -134,20 +139,20 @@
             <img class="w-5 text-[#B3B3B3]" src="assets/icons8-expand-arrow-24.png" alt="">
           </div>
         </div>
-        <div>
+        <div class="hidden md:block">
           <a href=""><p class="text-[14px] text-[#666666] transition-transform duration-300 ease-out hover:scale-110">About Us</p></a>
         </div>
-        <div>
+        <div class="hidden md:block">
           <a href=""><p class="text-[14px] text-[#666666] transition-transform duration-300 ease-out hover:scale-110">Contact Us</p></a>
         </div>
       </div>
-      <div>
+      <div class="hidden md:block">
         <img class="transition-transform duration-300 ease-out hover:scale-110" src="assets/Call Now.png" alt="" />
       </div>
     </div>
-    <section>
+    <section class="hidden md:block">
       <div>
-        <div style="background-image: url(assets/Breadcrumbs-Photoroom.png);" class=" h-20">
+        <div style="background-image: url(assets/Breadcrumbs-Photoroom.png);" class=" h-20 ">
           <div class="flex gap-2 justify-start items-center p-7 container mx-auto px-42 ">
             <div>
               <img class="transition-transform duration-300 ease-out hover:scale-110" src="assets/home-1 1.png" alt="">
@@ -161,23 +166,23 @@
   </header>
   <main>
     <!-- 1st section -->
-    <section class="mt-20">
-      <div class="flex justify-between container mx-auto px-42 gap-5">
-        <div>
-          <p class="text-[#00B207] text-[14px]">Welcome to shopery</p>
+    <section class="mt-5 md:mt-20 lg:mt-20">
+      <div class="md:flex md:justify-between container mx-auto lg:px-42 p-4 md:p-0 lg:p-0 gap-5">
+        <div class=" text-center md:text-left flex flex-col items-center md:items-start">
+          <p class="text-[#00B207] text-[10px] md:text-[14px]">Welcome to shopery</p>
           <h1
-            class="text-[#1A1A1A] text-[72px] font-semibold transition-transform duration-300 ease-out hover:scale-110">
+            class=" text-[#1A1A1A] text-[35px] md:text-[72px] font-semibold transition-transform duration-300 ease-out hover:scale-110">
             Fresh & Healthy Organic Food
           </h1>
-          <p class="text-[#1A1A1A] text-[32px]">
-            Sale up to <span class="text-[#FF8A00] text-[32]">30% OFF</span>
+          <p class="text-[#1A1A1A] text-[20px] md:text-[32px]">
+            Sale up to <span class="text-[#FF8A00] text-[20px] md:text-[32]">30% OFF</span>
           </p>
-          <p class="text-[#808080] text-[14px] pb-6">
+          <p class="text-[#808080] text-[12px] md:text-[14px] pb-6">
             Free shipping on all your order. we deliver, you enjoy
           </p>
           <!-- button -->
           <div
-            class="flex border bg-[#00B207] border-none rounded-4xl w-50 items-center justify-center p-4 gap-3 transition-transform duration-300 ease-out hover:scale-110">
+            class="flex border bg-[#00B207] border-none rounded-4xl w-50 items-center justify-center p-4 gap-3 transition-transform duration-300 ease-out hover:scale-110 mb-10 md:mb-0">
             <div>
               <button class="text-[16px] text-[#FFFFFF]">Shop now</button>
             </div>
@@ -193,22 +198,22 @@
       </div>
     </section>
     <!-- 2nd section -->
-    <section class="mt-20">
-      <div class="flex justify-between container mx-auto px-42  items-center">
+    <section class="mt-13 md:mt-20">
+      <div class="flex flex-col md:flex-row md:justify-between container mx-auto md:px-42 p-5 md:p-0 items-center">
         <div class="shadow-xl transition-transform duration-300 ease-out hover:scale-110"
           style="background-image: url(assets/BG.png);">
           <img class="transition-transform duration-300 ease-out hover:scale-110" src="assets/Image (1).png" alt="" />
         </div>
         <div>
-          <div>
+          <div class="text-center md:text-start p-4">
             <h1
-              class="text-[56px] text-[#002603] w-140 font-semibold transition-transform duration-300 ease-out hover:scale-110">
+              class="pt-10 text-[30px] md:text-[56px] text-[#002603] md:w-140 font-semibold transition-transform duration-300 ease-out hover:scale-110">
               100% Trusted Organic Food Store</h1>
-            <p class="text-[16px] text-[#808080] w-150">Pellentesque a ante vulputate leo porttitor luctus sed eget
+            <p class="text-[16px] text-[#808080] w-90 md:w-150">Pellentesque a ante vulputate leo porttitor luctus sed eget
               eros. Nulla et rhoncus neque. Duis non diam eget est luctus tincidunt a a mi. Nulla eu eros consequat
               tortor tincidunt feugiat. </p>
           </div>
-          <div class="grid grid-cols-2 gap-5  pt-3">
+          <div class="grid md:grid-cols-2  gap-5  pt-3">
             <div class="flex justify-center items-center gap-2">
               <div>
                 <img class="transition-transform duration-300 ease-out hover:scale-110" src="assets/Icon.png" alt="">
@@ -280,13 +285,13 @@
     </section>
     <div class="border-1 border-gray-100 mt-13"></div>
     <!-- 3rd section -->
-    <section class="mt-20">
-      <div class="flex justify-between container mx-auto px-42 items-center gap-5">
-        <div>
+    <section class="mt-10 md:mt-20">
+      <div class="flex flex-col md:flex-row md:justify-between p-4 md:p-0  container mx-auto md:px-42 items-center gap-5">
+        <div class="">
           <h1
-            class="text-[48px] text-[#1A1A1A] w-140 font-semibold transition-transform duration-300 ease-out hover:scale-110">
+            class="text-center md:text-start text-[30px] md:text-[48px] text-[#1A1A1A] w-90 md:w-140 font-semibold transition-transform duration-300 ease-out hover:scale-110">
             We Delivered, You Enjoy Your Order.</h1>
-          <p class="text-[#666666] text-[16px] w-140">Ut suscipit egestas suscipit. Sed posuere pellentesque nunc,
+          <p class=" text-[#666666] text-[16px] md:text-[16px]  pt-2 md:pt-0 md:w-140">Ut suscipit egestas suscipit. Sed posuere pellentesque nunc,
             ultrices consectetur velit dapibus eu. Mauris sollicitudin dignissim diam, ac mattis eros accumsan rhoncus.
             Curabitur auctor bibendum nunc eget elementum.</p>
           <div class="flex items-center gap-2 pt-2">
@@ -333,18 +338,18 @@
     </section>
     <!-- 4th section -->
     <section class="mt-20">
-      <div class="flex justify-center items-center container mx-auto px-42">
+      <div class="flex justify-center items-center p-4 md:p-0 container mx-auto px-42">
         <div class="flex flex-col justify-center items-center">
           <h1
-            class="text-[48px] text-[#1A1A1A] font-semibold transition-transform duration-300 ease-out hover:scale-110">
+            class=" text-[30px] md:text-[48px] text-[#1A1A1A] font-semibold transition-transform duration-300 ease-out hover:scale-110">
             Our Awesome Team</h1>
-          <p class="w-140 text-[16px] text-[#666666]">Pellentesque a ante vulputate leo porttitor luctus sed eget eros.
+          <p class=" text-center w-80 md:w-140 text-[16px] text-[#666666]">Pellentesque a ante vulputate leo porttitor luctus sed eget eros.
             Nulla et rhoncus neque. Duis non diam eget est luctus tincidunt a a mi.</p>
 
         </div>
       </div>
       <!-- card-1 -->
-      <div class="flex container mx-auto px-42 gap-6 mt-10 ">
+      <div class="flex flex-col justify-center items-center  md:flex-row p-4 md:p-0 container mx-auto lg:px-42 gap-6 mt-10 ">
         <div
           class="border border-gray-200 rounded-xl shadow-xl transition-transform duration-300 ease-out hover:scale-110">
           <img src="assets/Image (3).png" alt="">
@@ -387,11 +392,11 @@
       </div>
     </section>
     <!-- 5th section -->
-    <section class="mt-15 bg-[#F2F2F2] h-110">
-      <div class="flex justify-between container mx-auto px-42 pt-20">
+    <section class="mt-15 bg-[#F2F2F2] h-215 md:h-110">
+      <div class="flex justify-between container p-4 mx-auto md:px-42 pt-20">
         <div>
           <h1
-            class="text-[#1A1A1A] text-[48px] font-semibold transition-transform duration-300 ease-out hover:scale-110">
+            class="text-[#1A1A1A] text-[25px] md:text-[48px] font-semibold transition-transform duration-300 ease-out hover:scale-110">
             Client Testimonail</h1>
         </div>
         <div>
@@ -399,7 +404,7 @@
         </div>
       </div>
       <!-- 5th section card-1 -->
-      <div class="flex justify-between container mx-auto px-42 mt-5 ">
+      <div class="flex flex-col md:flex-row md:justify-between justify-center items-center gap-5 container mx-auto md:px-42 mt-5 ">
         <div
           class="border border-gray-200 rounded-xl shadow-lg p-5 transition-transform duration-300 ease-out hover:scale-110">
           <div>
@@ -484,33 +489,33 @@
     <!-- 6th section -->
     <section class="mt- border border-none">
 
-      <div class="container mx-auto px-42">
-        <div class="flex justify-between items-center p-15 ">
+      <div class="container mx-auto md:px-42">
+        <div class="flex flex-col md:flex-row gap-8 justify-between items-center p-15 ">
           <div>
             <a href=""><img class="transition-transform duration-300 ease-out hover:scale-110 "
                 src="assets/Vector 11.png" alt=""></a>
           </div>
-          <h1 class="border-1 h-5 border-gray-200"></h1>
+          <h1 class="hidden md:block border-1 h-5 border-gray-200"></h1>
           <div>
             <a href=""><img class="transition-transform duration-300 ease-out hover:scale-110 " src="assets/mango-1.png"
                 alt=""></a>
           </div>
-          <h1 class="border-1 h-5 border-gray-200"></h1>
+          <h1 class="hidden md:block border-1 h-5 border-gray-200"></h1>
           <div>
             <a href=""><img class="transition-transform duration-300 ease-out hover:scale-110 "
                 src="assets/Group 12.png" alt=""></a>
           </div>
-          <h1 class="border-1 h-5 border-gray-200"></h1>
+          <h1 class="hidden md:block border-1 h-5 border-gray-200"></h1>
           <div>
             <a href=""><img class="transition-transform duration-300 ease-out hover:scale-110 " src="assets/food.png"
                 alt=""></a>
           </div>
-          <h1 class="border-1 h-5 border-gray-200"></h1>
+          <h1 class="hidden md:block border-1 h-5 border-gray-200"></h1>
           <div>
             <a href=""><img class="transition-transform duration-300 ease-out hover:scale-110 "
                 src="assets/bookoff-corporation-logo.png" alt=""></a>
           </div>
-          <h1 class="border-1 h-5 border-gray-200"></h1>
+          <h1 class="hidden md:block border-1 h-5 border-gray-200"></h1>
           <div>
             <a href=""><img class="transition-transform duration-300 ease-out hover:scale-110 " src="assets/Group13.png"
                 alt=""></a>
@@ -520,7 +525,7 @@
     </section>
     <!-- 7th section -->
     <section class="border border-dotted border-gray-200 p-10 bg-[#F7F7F7]">
-      <div class="flex justify-between items-center container mx-auto px-42 gap-5">
+      <div class="flex flex-col md:flex-row justify-center text-center md:justify-between md:items-center container mx-auto md:px-42 gap-5 p-4 md:p-0">
         <div>
           <h1 class="text-[20px] text-[#1A1A1A] transition-transform duration-300 ease-out hover:scale-110 ">Subcribe
             our Newsletter</h1>
@@ -528,9 +533,9 @@
             Phasellus imperdiet elit eu magna.</p>
         </div>
         <!-- subscribe -->
-        <div class="flex items-center w-full max-w-md mx-auto">
+        <div class=" flex items-center w-full container mx-auto ml-[-46px]">
           <input type="email" placeholder="Your email address"
-            class="fl px-4 py-2 rounded-l-full border border-gray-300 focus:outline-none">
+            class="flex px-4 py-2 rounded-l-full border border-gray-300 focus:outline-none">
           <button
             class="px-6 py-2 bg-[#00B207] text-white font-medium rounded-r-full hover:bg-green-700 transition-transform duration-300 ease-out hover:scale-110">
             Subscribe
@@ -559,8 +564,8 @@
     </section>
   </main>
   <!-- footer section -->
-  <footer class="bg-[#1A1A1A] h-80">
-    <div class="flex justify-between container mx-auto px-42 pb-10 p-10">
+  <footer class="bg-[#1A1A1A] h-260 md:h-80">
+    <div class="flex flex-col md:flex-row md:justify-between container gap-5 md:gap-0 mx-auto md:px-42 pb-10 p-10">
       <div class="flex flex-col gap-2">
         <img class=" w-60 transition-transform duration-300 ease-out hover:scale-110" src="assets/Logo 2.png" alt="">
         <p class="text-[14px] text-[#808080] w-85">Morbi cursus porttitor enim lobortis molestie. Duis gravida turpis
@@ -642,10 +647,10 @@
       </div>
     </div>
     <div
-      class="border-b-2 border-gray-600 container mx-auto px-42 w-296 transition-transform duration-300 ease-out hover:scale-110">
+      class=" border-b-2 border-gray-600 container mx-auto Md:px-42 md:w-296 transition-transform duration-300 ease-out hover:scale-110">
     </div>
-    <div class="flex justify-between container mx-auto px-42 pt-5">
-      <p class="text-[#808080] text-[14px] transition-transform duration-300 ease-out hover:scale-110">Ecobazar
+    <div class="flex flex-col md:flex-row md:justify-between justify-center items-center container mx-auto md:px-42 pt-5 gap-2 md:gap-0 p-4 md:p-0">
+      <p class="text-[#808080] text-[9px] md:text-[14px] transition-transform duration-300 ease-out hover:scale-110">Ecobazar
         eCommerce © 2025 Owner Bayazed Hasan. All Rights Reserved</p>
       <div class="flex items-center gap-2">
         <div class="transition-transform duration-300 ease-out hover:scale-110">
